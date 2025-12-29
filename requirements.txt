@@ -1,0 +1,7 @@
+pypdf
+langchain
+sentence-transformers
+numpy
+openai
+python-docx
+beautifulsoup4
