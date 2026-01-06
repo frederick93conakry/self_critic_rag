@@ -25,7 +25,7 @@ Chaque étape est isolée dans un module dédié afin de faciliter la maintenanc
 ## Utilisation
 
 1.    ```dans le terminal```
-Installer les librairies requises qui se trouvent dans le fichier : requirement.txt.    Vous aurez également d'un clé API d'openai.
+Installer les librairies requises qui se trouvent dans le fichier : requirement.txt.    Vous aurez également besoin d'une clé API d'openai.
    lancer le Programme avec : python -m src.main
 2. suivre les instructions qui s'afficherons dans le terminal
 3. commencer toujours par l'instruction ```ajouter``` pour avoir aumoins un document sur lequel le sytème ira recueillir les informations.
